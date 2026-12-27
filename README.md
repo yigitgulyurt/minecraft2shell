@@ -119,9 +119,9 @@ Komutları çalıştırmadan önce ne yaptığınızı tamamen anladığınızda
 ## Yapay zekâ desteği
 
 <p align="center">
-  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-181818?style=for-the-badge" alt="OpenAI Codex" height="25"></a>
-  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-B95032?style=for-the-badge" alt="Claude" height="25"></a>
-  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3267CF?style=for-the-badge" alt="Gemini" height="25"></a>
+  <a href="https://openai.com/codex/"><img src="./.github/badges/codex.svg" alt="OpenAI Codex" height="25"></a>
+  <a href="https://claude.ai/"><img src="./.github/badges/claude.svg" alt="Claude" height="25"></a>
+  <a href="https://gemini.google.com/"><img src="./.github/badges/gemini.svg" alt="Gemini" height="25"></a>
 </p>
 
 ## Lisans
@@ -220,9 +220,9 @@ Make sure you fully understand what you're doing before running any commands!
 ## AI assistance
 
 <p align="center">
-  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OpenAI_Codex-181818?style=for-the-badge" alt="OpenAI Codex" height="25"></a>
-  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-B95032?style=for-the-badge" alt="Claude" height="25"></a>
-  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-3267CF?style=for-the-badge" alt="Gemini" height="25"></a>
+  <a href="https://openai.com/codex/"><img src="./.github/badges/codex.svg" alt="OpenAI Codex" height="25"></a>
+  <a href="https://claude.ai/"><img src="./.github/badges/claude.svg" alt="Claude" height="25"></a>
+  <a href="https://gemini.google.com/"><img src="./.github/badges/gemini.svg" alt="Gemini" height="25"></a>
 </p>
 
 ## License
